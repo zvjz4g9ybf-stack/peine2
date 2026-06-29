@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<Title>peine vroo</title>
+
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #111;
+color: white;
+text-align: center;
+}
+hi {
+font-size: 60px;
+margin-top: 50px;
+color: #00ffcc;
+}
+.sub {
+font-size: 22px:
+margin-top: 10px;
+}
+.box {
+margin: 30px auto;
+padding: 15px;
+width: 80%;
+max-width: 400px;
+background: rgba(255,255,255,0.05);
+border-radius: 10px;
+}
+.counter {
+font-size: 22px;
+margin-top: 20px;
+color: #00ffcc;
+}
+img {
+width: 180px;
+margin-top: 20px;
+border-radius: 10px; 
+}
+button {
+margin-top: 20px;
+padding: 10px 15px; 
+border: none; 
+border-radius: 8px;
+background: #00ffcc; 
+color: #111;
+font-weigth: bold;
+cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<hi>PEINE VROO</HI>
+<div class="sub"peine autentico del oscar</div>
+<div class="box">
+<p> Acceso NFC detectado</p>
+<p> Disposituvo: Peine</p>
+<div class="counter">
+Escaneos NFC: <span id="count">0</span>
+</div>
+
+<button onclick="scan()">Simular escaneo</button>
+
+
+<img src="https://cdn.shopify.com/s/files/1/0590/9204/1917/files/ProfessionalHairCarePettine3in1.jpg?v=1704386040" alt="imagen 1">
+<p>imagen 1</p> 
+
+
+<img scr="https://previews.123rf.com/images/dinozzz/dinozzz1305/dinozzz130500001/19526130-authentic-golden-label-vector-illustration.jpg" alt="imagen 2" 
+<p>imagen 2</p>
+
+
+<img scr="https://chameleonmemes.com/wp-content/uploads/2024/09/Cat-selfie.jpg" alt="imagen 3">
+<p>imagen 3</p>
+
+<script>
+1let count = 0;
+
+function scan() {
+count++;
+document.getElementById("count").innerText = count;
+}
+</script>
+
+</body>
+</html>
